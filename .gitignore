@@ -1,0 +1,23 @@
+# Android
+*.iml
+.gradle
+build/
+app/build/
+*/build/
+local.properties
+gradle/wrapper/gradle-wrapper.jar
+
+# Local/private signing and service configuration
+*.jks
+*.keystore
+*.p12
+*.pem
+app/google-services.json
+legado.rar
+
+# IDE
+.idea/
+.vscode/
+*.bak
+*.log
+.DS_Store
